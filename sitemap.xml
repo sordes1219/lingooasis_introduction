@@ -15,4 +15,51 @@
     <xhtml:link rel="alternate" hreflang="en"
       href="https://sordes1219.github.io/lingooasis_introduction/en/" />
   </url>
+  <url>
+    <loc>https://sordes1219.github.io/lingooasis_introduction/guides/offline-translation/</loc>
+    <lastmod>2026-11-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sordes1219.github.io/lingooasis_introduction/guides/offline-translation/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://sordes1219.github.io/lingooasis_introduction/en/guides/offline-translation/" />
+  </url>
+  <url>
+    <loc>https://sordes1219.github.io/lingooasis_introduction/en/guides/offline-translation/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sordes1219.github.io/lingooasis_introduction/guides/offline-translation/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://sordes1219.github.io/lingooasis_introduction/en/guides/offline-translation/" />
+  </url>
+  <url>
+    <loc>https://sordes1219.github.io/lingooasis_introduction/guides/online-chat/</loc>
+    <lastmod>2026-11-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sordes1219.github.io/lingooasis_introduction/guides/online-chat/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://sordes1219.github.io/lingooasis_introduction/en/guides/online-chat/" />
+  </url>
+  <url>
+    <loc>https://sordes1219.github.io/lingooasis_introduction/en/guides/online-chat/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sordes1219.github.io/lingooasis_introduction/guides/online-chat/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://sordes1219.github.io/lingooasis_introduction/en/guides/online-chat/" />
+  </url>
+
+  <url>
+    <loc>https://sordes1219.github.io/lingooasis_introduction/guides/useful-phrases/</loc>
+    <lastmod>2026-11-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sordes1219.github.io/lingooasis_introduction/guides/useful-phrases/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://sordes1219.github.io/lingooasis_introduction/en/guides/useful-phrases/" />
+  </url>
+  <url>
+    <loc>https://sordes1219.github.io/lingooasis_introduction/en/guides/useful-phrases/</loc>
+    <lastmod>2026-11-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sordes1219.github.io/lingooasis_introduction/guides/useful-phrases/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://sordes1219.github.io/lingooasis_introduction/en/guides/useful-phrases/" />
+  </url>
+  <url>
+    <loc>https://sordes1219.github.io/lingooasis_introduction/guides/introduction-card/</loc>
+    <lastmod>2026-11-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sordes1219.github.io/lingooasis_introduction/guides/introduction-card/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://sordes1219.github.io/lingooasis_introduction/en/guides/introduction-card/" />
+  </url>
+  <url>
+    <loc>https://sordes1219.github.io/lingooasis_introduction/en/guides/introduction-card/</loc>
+    <lastmod>2026-11-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://sordes1219.github.io/lingooasis_introduction/guides/introduction-card/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://sordes1219.github.io/lingooasis_introduction/en/guides/introduction-card/" />
+  </url>
 </urlset>
