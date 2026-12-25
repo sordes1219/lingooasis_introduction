@@ -1362,6 +1362,189 @@ h1 .highlight:after {
 .guide-cta .cta-row {
   justify-content: center;
 }
+.phrase-feature-actions {
+  margin: 24px 0 22px;
+}
+.travel-phrase-guide .phrase-feature-points {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.phrase-feature-points li {
+  margin: 0 !important;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: #f7fcfb;
+}
+.phrase-feature-points strong {
+  display: block;
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+.phrase-feature-points p {
+  margin: 0;
+  font-size: 14px;
+}
+.phrase-feature-example {
+  margin: 28px 0;
+  padding: 24px;
+  border-radius: 20px;
+  background: #eaf9f5;
+}
+.phrase-feature-example figcaption {
+  color: #087478;
+  font-size: 14px;
+  font-weight: 750;
+}
+.travel-phrase-guide .phrase-feature-flow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 18px 0;
+  padding: 0;
+  list-style: none;
+}
+.phrase-feature-flow li {
+  margin: 0 !important;
+  padding: 18px;
+  border-radius: 14px;
+  background: #fff;
+}
+.phrase-feature-flow strong {
+  display: block;
+  margin-bottom: 10px;
+  color: #087478 !important;
+  font-size: 12px;
+}
+.phrase-feature-flow p {
+  margin: 0;
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+.phrase-feature-example .phrase-feature-note {
+  margin: 0;
+  font-size: 12px;
+}
+.travel-phrase-guide .phrase-situations > section {
+  margin: 28px 0;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+.phrase-examples > summary {
+  padding: 15px 18px;
+  border: 1px solid #ccece5;
+  border-radius: 12px;
+  background: #f7fcfb;
+  color: #087478;
+  font-size: 14px;
+  font-weight: 750;
+  cursor: pointer;
+}
+.phrase-examples[open] > summary {
+  background: #eaf9f5;
+}
+.travel-phrase-guide .phrase-list {
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.phrase-entry {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 16px;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #fff;
+}
+.travel-phrase-guide .phrase-meaning {
+  margin: 0 0 6px;
+  font-size: 14px;
+  line-height: 1.7;
+}
+.travel-phrase-guide .phrase-english {
+  margin: 0;
+  color: var(--ink);
+  font-size: 19px;
+  font-weight: 650;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.phrase-copy {
+  min-height: 44px;
+  padding: 9px 12px;
+  border: 1px solid #b8dfdb;
+  border-radius: 10px;
+  background: #f0fbf8;
+  color: #087478;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.phrase-copy[hidden] {
+  display: none;
+}
+.phrase-copy:hover {
+  background: #e0f6f0;
+}
+.phrase-copy:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+.travel-phrase-guide .phrase-copy-status {
+  position: fixed;
+  z-index: 20;
+  bottom: 20px;
+  left: 50%;
+  width: max-content;
+  max-width: calc(100% - 32px);
+  margin: 0;
+  padding: 12px 18px;
+  border: 1px solid #b8dfdb;
+  border-radius: 12px;
+  background: #effbf7;
+  color: var(--ink);
+  box-shadow: 0 6px 24px rgba(16, 40, 85, 0.12);
+  font-size: 14px;
+  line-height: 1.6;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+.travel-phrase-guide .phrase-copy-status:empty {
+  padding: 0;
+  border: 0;
+  box-shadow: none;
+}
+.phrase-dialogue {
+  margin: 16px 0 28px;
+  padding: 20px 24px;
+  border-left: 3px solid #b8dfdb;
+  border-radius: 0 16px 16px 0;
+  background: #f7fcfb;
+}
+.phrase-dialogue p:last-child {
+  margin-bottom: 0;
+}
+.phrase-dialogue strong,
+.phrase-dialogue span {
+  display: block;
+}
+.phrase-dialogue strong {
+  color: #087478;
+  font-size: 13px;
+}
+.phrase-dialogue [lang="en"] {
+  color: var(--ink);
+  font-weight: 650;
+}
 .guide-back {
   margin: 20px 0 0 !important;
   color: rgba(255, 255, 255, 0.86);
@@ -1410,6 +1593,24 @@ h1 .highlight:after {
   .guide-cta {
     margin-top: 45px;
     padding: 48px 18px;
+  }
+  .travel-phrase-guide .phrase-feature-points,
+  .travel-phrase-guide .phrase-feature-flow {
+    grid-template-columns: 1fr;
+  }
+  .phrase-feature-example {
+    padding: 20px;
+  }
+  .phrase-entry {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    padding: 18px;
+  }
+  .phrase-copy {
+    justify-self: start;
+  }
+  .phrase-dialogue {
+    padding: 18px;
   }
 }
 
