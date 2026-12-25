@@ -1362,6 +1362,93 @@ h1 .highlight:after {
 .guide-cta .cta-row {
   justify-content: center;
 }
+.phrase-feature-actions {
+  margin: 24px 0 22px;
+}
+.travel-phrase-guide .phrase-feature-points {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.phrase-feature-points li {
+  margin: 0 !important;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: #f7fcfb;
+}
+.phrase-feature-points strong {
+  display: block;
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+.phrase-feature-points p {
+  margin: 0;
+  font-size: 14px;
+}
+.phrase-feature-example {
+  margin: 28px 0;
+  padding: 24px;
+  border-radius: 20px;
+  background: #eaf9f5;
+}
+.phrase-feature-example figcaption {
+  color: #087478;
+  font-size: 14px;
+  font-weight: 750;
+}
+.travel-phrase-guide .phrase-feature-flow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 18px 0;
+  padding: 0;
+  list-style: none;
+}
+.phrase-feature-flow li {
+  margin: 0 !important;
+  padding: 18px;
+  border-radius: 14px;
+  background: #fff;
+}
+.phrase-feature-flow strong {
+  display: block;
+  margin-bottom: 10px;
+  color: #087478 !important;
+  font-size: 12px;
+}
+.phrase-feature-flow p {
+  margin: 0;
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+.phrase-feature-example .phrase-feature-note {
+  margin: 0;
+  font-size: 12px;
+}
+.travel-phrase-guide .phrase-situations > section {
+  margin: 28px 0;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+.phrase-examples > summary {
+  padding: 15px 18px;
+  border: 1px solid #ccece5;
+  border-radius: 12px;
+  background: #f7fcfb;
+  color: #087478;
+  font-size: 14px;
+  font-weight: 750;
+  cursor: pointer;
+}
+.phrase-examples[open] > summary {
+  background: #eaf9f5;
+}
 .travel-phrase-guide .phrase-list {
   margin: 20px 0 0;
   padding: 0;
@@ -1506,6 +1593,13 @@ h1 .highlight:after {
   .guide-cta {
     margin-top: 45px;
     padding: 48px 18px;
+  }
+  .travel-phrase-guide .phrase-feature-points,
+  .travel-phrase-guide .phrase-feature-flow {
+    grid-template-columns: 1fr;
+  }
+  .phrase-feature-example {
+    padding: 20px;
   }
   .phrase-entry {
     grid-template-columns: minmax(0, 1fr);
